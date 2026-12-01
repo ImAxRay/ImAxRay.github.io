@@ -20,7 +20,7 @@
 </main>
 <script>
 var d = location.hash.slice(1);
-if (d) document.getElementById("open").href =
+if (/^[A-Za-z0-9_-]+$/.test(d)) document.getElementById("open").href =
   "intent://addons?d=" + d + "#Intent;scheme=arcmusic;package=io.github.imaxray.arc;end";
 </script>
 </body>
