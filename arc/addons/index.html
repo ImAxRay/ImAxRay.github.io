@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Add-ons for Arc</title>
+<link rel="icon" href="/logo.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><img src="/logo.png" alt="Arc logo"><h1>Arc</h1></header>
+<p class="lead">Someone shared their add-on setup for Arc with you.</p>
+<p>Open this link on an Android phone with Arc installed. Arc shows the add-ons first, and you choose which ones to add.</p>
+<p><a class="btn" id="open" href="https://github.com/ImAxRay/arc/releases/latest">Open in Arc</a></p>
+<p>No Arc yet? <a href="https://github.com/ImAxRay/arc/releases/latest">Get Arc</a>, then open the link again.</p>
+<p style="color:var(--soft);font-size:15px">The setup is in the part of the link after #. Browsers never send that part to any server, so this site doesn't see it.</p>
+<footer><a href="/">Arc</a><a href="/privacy.html">Privacy policy</a></footer>
+</main>
+<script>
+var d = location.hash.slice(1);
+if (d) document.getElementById("open").href =
+  "intent://addons?d=" + d + "#Intent;scheme=arcmusic;package=io.github.imaxray.arc;end";
+</script>
+</body>
+</html>

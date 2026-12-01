@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.imaxray.arc",
+    "sha256_cert_fingerprints": ["56:CB:FB:A3:54:FD:75:95:1E:D3:5C:1C:63:4F:E3:CD:A5:8B:83:04:78:2A:F7:E4:7E:6D:6F:9F:B6:DA:C9:3E"]
+  }
+}]
